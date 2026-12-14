@@ -74,7 +74,7 @@ File: [`ntnu-msca-dn-mentor.md`](ntnu-msca-dn-mentor.md). This is a first versio
 | | |
 |---|---|
 | **Best for** | Writing teams with NTNU as coordinator of an MSCA Doctoral Network, in the final weeks before the deadline. The mentor reviews sections of Part B, checks consistency across Part B1, Part B2 and Part A, and plans the work to the deadline. You write the text. |
-| **Calls covered** | MSCA Doctoral Networks 2026 (HORIZON-MSCA-2026-DN-01-01, deadline 24 November 2026), standard Doctoral Networks only. |
+| **Calls covered** | MSCA Doctoral Networks 2026 (HORIZON-MSCA-2026-DN-01-01, deadline 24 November 2026), standard Doctoral Networks only. This call is closed. The 2027 call is planned to open on 26 May 2027; the mentor does not yet cover it. |
 | **How it works** | It asks which job you want done, then delivers it in a fixed format: findings ranked by priority, tables to check, or a checklist. It names what costs points and asks the question that lets you fix it. It does not write text for you. |
 | **Sources** | The Horizon Europe Work Programme 2026–2027 for MSCA, the Part B application form and the evaluation form, on the [Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2026-DN-01-01). The call facts are written into the prompt. The mentor does not search the web. |
 | **Call facts last checked** | 27 October 2026. Some facts come from the Guide for Applicants only and were not checked again. |
