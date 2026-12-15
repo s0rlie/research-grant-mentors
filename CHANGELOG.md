@@ -37,6 +37,31 @@ First public version of the MSCA Doctoral Networks mentor.
 - Internal labels no longer appear in replies.
 - Shorter than the version used before publication, by about 1,200 characters.
 
+## ntnu-msca-se-mentor.md
+
+### v0.1 — Beta (15 December 2026)
+
+First version of the MSCA Staff Exchanges mentor, derived from the Doctoral Networks mentor.
+
+- Covers the MSCA Staff Exchanges 2027 call, with NTNU as coordinator or partner.
+- Call facts from the Work Programme 2026–2027 for MSCA, the Guide for Applicants version 7.0 and the Part B application form version 7.0, both of 15 December 2026.
+- Made for teams at any stage: a consortium and rules check, idea work, a secondment plan check, section and full reviews, a consistency check, a pre-submission check and a plan to the deadline.
+- Advice for each section of Part B1, and a partner table that links what each partner brings to the secondments and the lasting collaboration.
+- Names the rules from earlier calls that no longer apply, for teams that reuse an older proposal.
+
+## ntnu-msca-pf-mentor.md
+
+### v0.1 — Beta (15 December 2026)
+
+First version of the MSCA Postdoctoral Fellowships mentor, derived from the ERC mentor.
+
+- Covers the MSCA Postdoctoral Fellowships 2027 call, European and Global Fellowships, with any eligible host.
+- Eligibility in one line for clear cases, counted to the call deadline. Unusual cases go to the host's EU adviser. It asks for months, never for the reason for leave or a break.
+- The one-sentence idea has two halves: the research, and why this researcher and this host need each other.
+- Advice for each section of Part B-1 and for the CV, partly from an annotated template by NTNU's EU advisers for the 2021 call, updated to the 2027 rules. Two short tables that link what the researcher learns and brings to the project and the next job.
+- A separate way in for supervisors. The mentor does not compare or rank candidates.
+- The rules are from the Work Programme 2026–2027 for MSCA. The proposal structure follows the 2026 application form and Guide until the 2027 versions are published; the mentor says so.
+
 ## ntnu-fripro-mentor.md
 
 ### v2.1 (27 October 2026)

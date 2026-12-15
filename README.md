@@ -1,5 +1,5 @@
 # research-grant-mentors
-Interview-based system prompts for developing research grant applications (FRIPRO, the ERC Consolidator Grant and MSCA Doctoral Networks; more calls planned). Asks questions rather than writing text. Optimised for NTNU's IDUN LLM services.
+Interview-based system prompts for developing research grant applications (FRIPRO, the ERC Consolidator Grant, and MSCA Doctoral Networks, Staff Exchanges and Postdoctoral Fellowships; more calls planned). Asks questions rather than writing text. Optimised for NTNU's IDUN LLM services.
 
 Before you use a mentor, read NTNU's [policy for use of ICT tools with generative artificial intelligence](https://i.ntnu.no/wiki/-/wiki/English/Use+of+ICT+tools+with+generative+artificial+intelligence+at+NTNU+-+policy).
 
@@ -13,7 +13,7 @@ File: [`ntnu-fripro-mentor.md`](ntnu-fripro-mentor.md). Planned work is in the [
 | **Calls covered** | Early Career Scientists, Radical Research Ideas, Experienced Scientists, and International Mobility. |
 | **How it works** | It interviews you. It asks you to state your idea in one sentence before it helps you draft. It reviews a draft against the assessment criteria and the project description template. |
 | **Sources** | The call texts and project description templates on [forskningsradet.no](https://www.forskningsradet.no/en/Portfolios/ground-breaking/fripro/). The call facts are written into the prompt. The mentor does not search the web. |
-| **Call facts last checked** | 13 October 2026. The facts are for the Research Council of Norway's current application system. FRIPRO moves to a new system during 2026. See the [roadmap](docs/ROADMAP.md). |
+| **Call facts last checked** | 13 October 2026. The facts are for the Research Council of Norway's current application system. Early Career, Experienced Scientists and International Mobility move to a new system on 14 January 2027. See the [roadmap](docs/ROADMAP.md). |
 | **Not included** | Top Researchers and other programmes. Budget tables and the application form. Your institution's internal deadlines and procedures. |
 | **It does not judge the science** | The mentor assesses how clearly a claim is stated and how well the parts of the proposal fit together. It cannot tell you whether an idea is new, important or correct. |
 
@@ -78,7 +78,7 @@ File: [`ntnu-msca-dn-mentor.md`](ntnu-msca-dn-mentor.md). This is a first versio
 | **How it works** | It asks which job you want done, then delivers it in a fixed format: findings ranked by priority, tables to check, or a checklist. It names what costs points and asks the question that lets you fix it. It does not write text for you. |
 | **Sources** | The Horizon Europe Work Programme 2026–2027 for MSCA, the Part B application form and the evaluation form, on the [Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2026-DN-01-01). The call facts are written into the prompt. The mentor does not search the web. |
 | **Call facts last checked** | 27 October 2026. Some facts come from the Guide for Applicants only and were not checked again. |
-| **Not included** | Industrial and Joint Doctorates, Postdoctoral Fellowships, Staff Exchanges and COFUND. NTNU as a partner rather than coordinator. The budget and the online forms in Part A. Your institution's internal deadlines and procedures. |
+| **Not included** | Industrial and Joint Doctorates and COFUND. Staff Exchanges and Postdoctoral Fellowships have their own mentors. NTNU as a partner rather than coordinator. The budget and the online forms in Part A. Your institution's internal deadlines and procedures. |
 | **It does not judge the science** | The mentor assesses how clearly a claim is stated and how well the parts of the proposal fit together. It cannot tell you whether the research, the training or the supervision is excellent. |
 
 ### Check the result
@@ -96,6 +96,69 @@ On GPT NTNU the mentor is ready to use with these four conversation starters. On
 - Check consistency across Part B1, Part B2 and Part A
 - Run the pre-submission check
 - Plan our work to the deadline
+
+## NTNU MSCA SE Mentor — beta
+
+File: [`ntnu-msca-se-mentor.md`](ntnu-msca-se-mentor.md). This is a first version. We are looking for teams who want to test it (see Feedback).
+
+| | |
+|---|---|
+| **Best for** | Teams that plan an MSCA Staff Exchanges proposal, with NTNU as coordinator or partner. The mentor checks the consortium against the rules, helps you find the core idea, checks the secondment plan, and reviews a draft. You write the text. |
+| **Calls covered** | MSCA Staff Exchanges 2027 (HORIZON-MSCA-2027-SE-01-01, deadline 13 April 2027). |
+| **How it works** | It starts where you are: an idea, a list of partners or a draft. It gives advice for each section of the proposal. Its central check is the secondment plan: who goes where, for how long, why, and whether the EU can fund it. It delivers findings in a fixed format, ranked by priority. |
+| **Sources** | The Horizon Europe Work Programme 2026–2027 for MSCA, the Guide for Applicants and the Part B application form for 2027, on the [Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-SE-01-01). The call facts are written into the prompt. The mentor does not search the web. |
+| **Call facts last checked** | 15 December 2026. |
+| **Not included** | Other MSCA actions. The online forms in Part A. Your institution's internal deadlines and procedures. |
+| **It does not judge the science** | The mentor assesses how clearly a claim is stated and how well the parts of the proposal fit together. It cannot tell you whether the research or the consortium is excellent. |
+
+### Check the result
+
+- **Call rules:** the Work Programme and the Guide for Applicants are the authority. Ask the [MSCA National Contact Point](https://www.forskningsradet.no/en/horizon-europe/ncp-national-contacts/) at the Research Council of Norway when they do not answer your question.
+- **The numbers:** the mentor adds up person-months and percentages. Check every sum against your own table and Part A.
+- **The science:** ask a senior colleague outside the consortium to read Part B1 before you submit. The mentor cannot replace that review.
+- **Use of AI:** Part B2 has a section on the use of generative AI. You are responsible for everything you submit.
+
+### Ways to start
+
+Add these five conversation starters on your platform. The mentor also works without one.
+
+- Check our consortium and the rules
+- We have an idea for a Staff Exchanges project
+- Check our secondment plan
+- We have a draft we want feedback on
+- Plan our work to the deadline
+
+## NTNU MSCA PF Mentor — beta
+
+File: [`ntnu-msca-pf-mentor.md`](ntnu-msca-pf-mentor.md). This is a first version. We are looking for researchers and supervisors who want to test it (see Feedback).
+
+| | |
+|---|---|
+| **Best for** | Researchers with a PhD who plan an application for an MSCA Postdoctoral Fellowship, and supervisors who want to host one. It works for a host in any eligible country, not only for NTNU. The mentor checks eligibility, helps you develop an idea into Part B-1, and reviews a draft. You write the text. |
+| **Calls covered** | MSCA Postdoctoral Fellowships 2027 (HORIZON-MSCA-2027-PF-01-01, deadline 8 September 2027), European and Global Fellowships. |
+| **How it works** | It interviews you. It checks first, from one line of facts, whether you can apply. It asks you to state your idea in one sentence: what is new, why this host, and what the host gains. Then it helps you plan the ten pages and gives advice for each section. |
+| **Sources** | The Horizon Europe Work Programme 2026–2027 for MSCA, on the [Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-PF-01-01). The 2027 rules are final. The application form and the Guide for Applicants for 2027 come when the call opens, planned for 7 April 2027. Until then the mentor describes the 2026 versions and says so. |
+| **Call facts last checked** | 15 December 2026. |
+| **Not included** | Other MSCA actions. The online forms in Part A. The host's internal deadlines and procedures. The choice between candidates. |
+| **It does not judge the science** | The mentor assesses how clearly a claim is stated and how well the parts of the proposal fit together. It cannot tell you whether an idea, a researcher or a host is excellent. |
+
+### Check the result
+
+- **Eligibility:** the host confirms it before it submits. Near a limit, use the self-assessment tool that the European Research Executive Agency publishes with the call, and ask the host's EU adviser.
+- **Call rules:** the Work Programme and the Guide for Applicants are the authority. The MSCA National Contact Point in the host's country answers questions; in Norway it is at the [Research Council of Norway](https://www.forskningsradet.no/en/horizon-europe/ncp-national-contacts/).
+- **The science:** ask a colleague in your field and one outside it to read Part B-1 before you submit. The mentor cannot replace that review.
+- **Use of AI:** the proposal must explain how you used AI tools. You are responsible for everything you submit.
+
+### Ways to start
+
+Add these six conversation starters on your platform: the prompt expects one of them as the opening message.
+
+- Am I eligible for an MSCA Postdoctoral Fellowship?
+- I have an idea for a fellowship project
+- Review my draft
+- I got an evaluation report from an earlier call
+- I am a supervisor who wants to host a fellow
+- Show me the journey from idea to submitted proposal
 
 ## Set-up
 
@@ -129,7 +192,7 @@ These limits come from how language models work. They apply to every mentor and 
 
 ## Feedback
 
-Report an error or suggest an improvement under [Issues](https://github.com/s0rlie/research-grant-mentors/issues). Do not include personal data or text from an application.
+Report an error, suggest an improvement or tell us how a test went under [Issues](https://github.com/s0rlie/research-grant-mentors/issues). Do not include personal data or text from an application.
 
 ## Licence
 
