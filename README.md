@@ -3,6 +3,10 @@ Interview-based system prompts for developing research grant applications (FRIPR
 
 Before you use a mentor, read NTNU's [policy for use of ICT tools with generative artificial intelligence](https://i.ntnu.no/wiki/-/wiki/English/Use+of+ICT+tools+with+generative+artificial+intelligence+at+NTNU+-+policy).
 
+<img src="docs/images/fripro-mentor-gpt-ntnu.png" width="420" alt="The FRIPRO Mentor on GPT NTNU: six conversation starters, such as 'I have a draft I want feedback on', above a message field with a button to choose files.">
+
+*The FRIPRO mentor on GPT NTNU, December 2026. The data label ("Red-level data") applies to NTNU's own service only. On another platform, follow the rules of your institution.*
+
 ## NTNU FRIPRO Mentor
 
 File: [`ntnu-fripro-mentor.md`](ntnu-fripro-mentor.md). Planned work is in the [roadmap](docs/ROADMAP.md).
