@@ -194,10 +194,20 @@ These limits come from how language models work. They apply to every mentor and 
 - **It does not know today's date unless the platform or you supply it.** Planning to a deadline depends on it, so give the date if it asks.
 - **Text it writes tends towards common phrasing.** Keep your own formulations where they carry your idea.
 
+## Test a change
+
+You can adapt a mentor and see what your change does. The script [`scripts/try_prompt.py`](scripts/try_prompt.py) sends the same message to a mentor five times and saves the replies in one text file. Run it before and after your change, and compare the two files.
+
+1. Install Python 3.8 or later, and clone or download this repository. The script needs no other packages.
+2. Get an API key for a service with an OpenAI-compatible API. The default is [NTNU's service](https://www.hpc.ntnu.no/idun/documentation/ai-coding-assistant-and-large-language-models-llms-on-idun/), which needs NTNU's network or VPN. For another service, add `--url` and its address.
+3. Run `python scripts/try_prompt.py` in a terminal. The script asks for the key, the mentor, the model and the message.
+
+The replies are saved in the folder `reports`, which Git ignores. Do not send personal data or text from a real application. To see all options, add `--help`.
+
 ## Feedback
 
 Report an error, suggest an improvement or tell us how a test went under [Issues](https://github.com/s0rlie/research-grant-mentors/issues). Do not include personal data or text from an application.
 
 ## Licence
 
-The prompts and documentation are licensed under [CC BY 4.0](LICENSE). You may copy and adapt them if you give credit and link to this repository. Version history is in the [changelog](CHANGELOG.md).
+The prompts, documentation and scripts are licensed under [CC BY 4.0](LICENSE). You may copy and adapt them if you give credit and link to this repository. Version history is in the [changelog](CHANGELOG.md).
